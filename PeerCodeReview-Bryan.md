@@ -1,8 +1,8 @@
-Case #1 -> Clone and build 
-Description -> Build the project. Clone the github repository to a local folder. Open the project in NetBeans. Clean and Build.
-Expected output -> BUILD SUCCESSFUL.
-Actual output -> BUILD SUCCESSFUL.
-Pass -> Yes
+* Case #1 -> Clone and build 
+* Description -> Build the project. Clone the github repository to a local folder. Open the project in NetBeans. Clean and Build.
+* Expected output -> BUILD SUCCESSFUL.
+* Actual output -> BUILD SUCCESSFUL.
+* Pass -> Yes
 
 
 Case #2 -> Read
